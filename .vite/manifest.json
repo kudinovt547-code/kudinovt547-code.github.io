@@ -1,0 +1,49 @@
+{
+  "_framework-B5gSXtEp.js": {
+    "file": "assets/framework-B5gSXtEp.js",
+    "name": "framework",
+    "imports": [
+      "_rolldown-runtime-QTnfLwEv.js"
+    ]
+  },
+  "_rolldown-runtime-QTnfLwEv.js": {
+    "file": "assets/rolldown-runtime-QTnfLwEv.js",
+    "name": "rolldown-runtime"
+  },
+  "app/dashboard.tsx": {
+    "file": "assets/dashboard-C_OdqeIt.js",
+    "name": "dashboard",
+    "src": "app/dashboard.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-QTnfLwEv.js",
+      "_framework-B5gSXtEp.js"
+    ]
+  },
+  "node_modules/vinext/dist/shims/layout-segment-context.js": {
+    "file": "assets/layout-segment-context-C4IrFxDQ.js",
+    "name": "layout-segment-context",
+    "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-QTnfLwEv.js",
+      "_framework-B5gSXtEp.js",
+      "virtual:vinext-app-browser-entry"
+    ]
+  },
+  "virtual:vinext-app-browser-entry": {
+    "file": "assets/index-BISccpl4.js",
+    "name": "index",
+    "src": "virtual:vinext-app-browser-entry",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-QTnfLwEv.js",
+      "_framework-B5gSXtEp.js"
+    ],
+    "dynamicImports": [
+      "node_modules/vinext/dist/shims/layout-segment-context.js",
+      "virtual:vinext-app-browser-entry",
+      "app/dashboard.tsx"
+    ]
+  }
+}
